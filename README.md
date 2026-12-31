@@ -1,33 +1,33 @@
-✊ Rock Paper Scissors
+# ✊ **Rock Paper Scissors**
 
-A simple Rock Paper Scissors game built with C++.
+**A simple Rock Paper Scissors game built with C++.**
 
-📌 About The Project
+## 📌 **About The Project**
 
-Rock Paper Scissors is a classic game where the player competes against the computer by choosing one of three options:
+**Rock Paper Scissors is a classic game where the player competes against the computer by choosing one of three options:**
 
-- ✊ Rock
-- 📄 Paper
-- ✂️ Scissors
+* ✊ **Rock**
+* 📄 **Paper**
+* ✂️ **Scissors**
 
-The game determines the winner based on the traditional rules.
+**The game determines the winner based on the traditional rules.**
 
-🛠️ Built With
+## 🛠️ **Built With**
 
-- C++
-- Standard C++ Library
+* **C++**
+* **Standard C++ Library**
 
-🎮 Game Rules
+## 🎮 **Game Rules**
 
-- Rock beats Scissors.
-- Scissors beats Paper.
-- Paper beats Rock.
-- Matching choices result in a draw.
+* **Rock beats Scissors.**
+* **Scissors beats Paper.**
+* **Paper beats Rock.**
+* **Matching choices result in a draw.**
 
-👨‍💻 Author
+## 👨‍💻 **Author**
 
-Created as a personal C++ project.
+**Created as a personal C++ project.**
 
-📄 License
+## 📄 **License**
 
-MIT License.
+**MIT License.**
